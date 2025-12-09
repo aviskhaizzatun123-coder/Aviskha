@@ -1,0 +1,231 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>MA NU AL MUSTAQIM — Profil</title>
+  <meta name="description" content="Profil Madrasah Aliyah Nahdlatul Ulama Al Mustaqim" />
+  <style>
+    :root{
+      --bg:#f7fbff; --card:#ffffff; --muted:#6b7280; --accent:#0ea5a4; --accent-2:#0369a1; --glass:rgba(255,255,255,0.6);
+      --radius:14px; --max-w:1100px;
+      font-family: Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+    }
+    *{box-sizing:border-box}
+    body{margin:0;background:linear-gradient(180deg,#f0f9ff 0%,var(--bg) 60%);color:#0f172a;line-height:1.6}
+    .container{max-width:var(--max-w);margin:0 auto;padding:28px}
+
+    /* Header */
+    header{display:flex;align-items:center;justify-content:space-between;padding:18px 0}
+    .brand{display:flex;gap:12px;align-items:center}
+    .logo{width:64px;height:64px;border-radius:12px;display:flex;align-items:center;justify-content:center;background:linear-gradient(135deg,var(--accent),var(--accent-2));color:white;font-weight:700;font-size:18px}
+    nav{display:flex;gap:18px;align-items:center}
+    nav a{color:var(--muted);text-decoration:none;font-weight:600}
+    .cta{background:var(--accent);color:white;padding:10px 14px;border-radius:10px;text-decoration:none;font-weight:700}
+
+    /* Hero */
+    .hero{display:grid;grid-template-columns:1fr 420px;gap:28px;align-items:center;margin-top:20px}
+    .hero-card{background:var(--card);padding:28px;border-radius:var(--radius);box-shadow:0 8px 30px rgba(2,6,23,0.06)}
+    .hero .title{font-size:28px;margin:0 0 8px}
+    .hero p{margin:0;color:var(--muted)}
+    .stats{display:flex;gap:12px;margin-top:18px}
+    .stat{background:linear-gradient(180deg,rgba(14,165,164,0.06),transparent);padding:12px;border-radius:10px;flex:1}
+    .stat h3{margin:0;font-size:20px}
+    .stat p{margin:6px 0 0;color:var(--muted)}
+
+    /* Sections */
+    section{margin:28px 0}
+    .grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+    .card{background:var(--card);padding:18px;border-radius:12px;box-shadow:0 6px 20px rgba(2,6,23,0.04)}
+
+    /* Teachers */
+    .teachers{display:flex;gap:12px;flex-wrap:wrap}
+    .teacher{display:flex;gap:12px;align-items:center;padding:12px;border-radius:10px;background:linear-gradient(180deg,#fff, #fbfdff);min-width:220px}
+    .avatar{width:56px;height:56px;border-radius:50%;background:linear-gradient(135deg,#e6fffa,#f0f9ff);display:flex;align-items:center;justify-content:center;font-weight:700;color:var(--accent-2)}
+
+    /* Facilities gallery */
+    .gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+    .gallery img{width:100%;height:160px;object-fit:cover;border-radius:10px}
+
+    /* Contact */
+    .contact-grid{display:grid;grid-template-columns:1fr 360px;gap:18px}
+    form label{display:block;margin-bottom:8px;font-weight:600}
+    input, textarea{width:100%;padding:10px;border-radius:8px;border:1px solid #e6eef6;background:transparent}
+    button{background:var(--accent);color:white;padding:10px 14px;border-radius:10px;border:0;font-weight:700}
+
+    footer{margin-top:40px;padding:22px 0;color:var(--muted);font-size:14px;text-align:center}
+
+    /* Responsive */
+    @media (max-width:900px){.hero{grid-template-columns:1fr} .container{padding:18px} .grid-3{grid-template-columns:1fr} .gallery{grid-template-columns:repeat(2,1fr)} .contact-grid{grid-template-columns:1fr}}
+    @media (max-width:420px){nav{display:none}}
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      
+         <img src="image/logoma.png" height="210" width="210"> 
+
+        <div>
+          <div style="font-weight:800">MA NU AL MUSTAQIM</div>
+          <div style="font-size:13px;color:var(--muted)">Madrasah Aliyah — Berakhlakul Karimah</div>
+        </div>
+      </div>
+      <nav>
+        <a href="#about">Tentang</a>
+        <a href="#visi">Visi & Misi</a>
+        <a href="#kurikulum">Kurikulum</a>
+        <a href="#fasilitas">Fasilitas</a>
+        <a href="#kontak" class="cta">Hubungi Kami</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="hero-card">
+          <h1 class="title">Selamat datang di MA NU Al Mustaqim</h1>
+          <p>Madrasah Aliyah berbasis pesantren yang mengedepankan ilmu agama dan sains — mempersiapkan generasi berakhlak, terampil, dan siap bersaing.</p>
+          <div class="stats">
+            <div class="stat">
+              <h3>450+</h3>
+              <p>Santri aktif</p>
+            </div>
+            <div class="stat">
+              <h3>40</h3>
+              <p>Tenaga pendidik</p>
+            </div>
+            <div class="stat">
+              <h3>3</h3>
+              <p>Program unggulan</p>
+            </div>
+          </div>
+
+          <div style="margin-top:18px;display:flex;gap:10px">
+            <a href="#pendaftaran" class="cta">Daftar Sekarang</a>
+            <a href="#fasilitas" style="padding:10px 14px;border-radius:10px;background:transparent;border:1px solid #e6eef6;text-decoration:none;font-weight:700;color:var(--muted)">Jelajahi Fasilitas</a>
+          </div>
+        </div>
+
+        <aside>
+          <div class="hero-card">
+            <h3>Info Singkat</h3>
+            <p style="color:var(--muted)">Alamat: Jl. Pasar Lama Ponpes Al-Mustaqim , Kecamatan Kedung, Kabupaten Jepara.<br>Telepon:0895 2654 9552  <br>Email: manualmustaqim.jpr@gmail.com</p>
+            <hr style="margin:16px 0;border:none;border-top:1px solid #eef6fb">
+            <h4 style="margin:0 0 8px">Jam Pelayanan</h4>
+            <p style="margin:0;color:var(--muted)">Senin — Jumat: 07:00 — 15:00<br>Sabtu: 07:30 — 12:00</p>
+          </div>
+        </aside>
+      </section>
+
+      <section id="about">
+        <div class="card">
+          <h2>Tentang Kami</h2>
+          <p style="color:var(--muted)">MA NU Al Mustaqim berdiri sejak tahun 19XX dengan tujuan menghasilkan lulusan yang memiliki kompetensi akademik kuat serta akhlak yang mulia. Kami mengintegrasikan pendidikan agama pesantren dengan kurikulum madrasah untuk keseimbangan ilmu dan moral.</p>
+        </div>
+      </section>
+
+      <section id="visi" class="grid-3">
+        <div class="card">
+          <h3>Visi</h3>
+          <p style="color:var(--muted)">Menjadi lembaga pendidikan unggul yang berlandaskan Ahlussunnah wal Jama'ah, menghasilkan generasi pemimpin yang beriman, cerdas, dan berdaya saing global.</p>
+        </div>
+        <div class="card">
+          <h3>Misi</h3>
+          <ul style="margin:8px 0 0;color:var(--muted)">
+            <li>Menyelenggarakan pendidikan agama dan umum berkualitas.</li>
+            <li>Mendidik santri berakhlak mulia dan berdedikasi terhadap masyarakat.</li>
+            <li>Mengembangkan potensi kepemimpinan dan keterampilan abad 21.</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>Nilai Inti</h3>
+          <p style="color:var(--muted)">Iman — Ilmu — Amanah — Harmoni</p>
+        </div>
+      </section>
+
+      <section id="kurikulum">
+        <h2>Program & Kurikulum</h2>
+        <div class="card" style="margin-top:10px">
+          <p style="color:var(--muted)">Kurikulum kami memadukan kurikulum nasional MA dengan penguatan kitab kuning, tahfizh Al-Qur'an, dan pembiasaan akhlak. Terdapat juga program ekstra seperti Bahasa Inggris, Komputer, Kewirausahaan, serta kegiatan OSIS dan ekstrakurikuler olahraga & seni.</p>
+        </div>
+      </section>
+
+      <section id="fasilitas">
+        <h2>Fasilitas</h2>
+        <div class="gallery" style="margin-top:10px">
+          <img src="image/kelas.jpeg"  alt="Kelas Rapi">
+          <img src="image/fasilitas1.jpeg" alt="Perpustakaan">
+          <img src="https://via.placeholder.com/600x400?text=Asrama" alt="Asrama">
+          <img src="https://via.placeholder.com/600x400?text=Lapangan+Olahraga" alt="Lapangan Olahraga">
+          <img src="https://via.placeholder.com/600x400?text=Laboratorium" alt="Laboratorium">
+          <img src="https://via.placeholder.com/600x400?text=Musholla" alt="Musholla">
+        </div>
+      </section>
+
+      <section id="tenaga-pendidik">
+        <h2>Tenaga Pendidik & Staf</h2>
+        <div class="card" style="margin-top:10px">
+          <div class="teachers">
+            <div class="teacher"><div class="avatar">Agus</div><div><strong>Sholahuddin.MA</strong><div style="color:var(--muted);font-size:13px">Kepala Madrasah</div></div></div>
+            <div class="teacher"><div class="avatar">Bu</div><div><strong>Putri Fitriyah</strong><div style="color:var(--muted);font-size:13px">Guru Bahasa Indonesia</div></div></div>
+            <div class="teacher"><div class="avatar">Pak</div><div><strong>misbahun Nasihin</strong><div style="color:var(--muted);font-size:13px">Guru PAI</div></div></div>
+            <div class="teacher"><div class="avatar">Bu</div><div><strong>Aviskha Izzatun Noilufar,S.Pd</strong><div style="color:var(--muted);font-size:13px">Wakil Kepala Bidang Kesiswaan</div></div></div>
+          </div>
+        </div>
+      </section>
+
+      <section id="pendaftaran">
+        <h2>Pendaftaran</h2>
+        <div class="card" style="margin-top:10px">
+          <p style="color:var(--muted)">Pendaftaran Tahun Ajaran 20XX dibuka. Persyaratan: fotocopy raport, fotocopy akta kelahiran, pas foto 3x4, dan surat rekomendasi (jika ada). Biaya, jadwal seleksi, dan formulir dapat diunduh di kantor atau di website resmi.</p>
+        </div>
+      </section>
+
+      <section id="kontak">
+        <h2>Kontak</h2>
+        <div class="contact-grid">
+          <div class="card">
+            <h3>Alamat & Kontak</h3>
+            <p style="color:var(--muted)">Alamat lengkap: Jl. Raya Kartini No.88, Kec. X, Kab. Y.<br>Telepon: (0271) 123456<br>Email: info@manualmustaqim.sch.id</p>
+            <div style="margin-top:12px">
+              <strong>Jam kerja</strong>
+              <p style="margin:6px 0;color:var(--muted)">Senin — Jumat: 07:00 — 15:00</p>
+            </div>
+          </div>
+
+          <div class="card">
+            <h3>Pesan & Pertanyaan</h3>
+            <form onsubmit="handleContact(event)">
+              <label for="name">Nama</label>
+              <input id="name" placeholder="Nama lengkap" required>
+              <label for="email">Email / No. Telepon</label>
+              <input id="email" placeholder="Email atau nomor telepon" required>
+              <label for="message">Pesan</label>
+              <textarea id="message" rows="4" placeholder="Tulis pesan..." required></textarea>
+              <div style="margin-top:8px"><button type="submit">Kirim Pesan</button></div>
+            </form>
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+    <footer>
+      © MA NU Al Mustaqim — Semua hak dilindungi. Dibuat dengan niat mendidik.
+    </footer>
+  </div>
+
+  <script>
+    function handleContact(e){
+      e.preventDefault();
+      const name=document.getElementById('name').value.trim();
+      const email=document.getElementById('email').value.trim();
+      const msg=document.getElementById('message').value.trim();
+      if(!name||!email||!msg){alert('Mohon lengkapi semua field.');return}
+      // Simulasi pengiriman: tampilkan ringkasan. Integrasikan endpoint server atau email service di produksi.
+      alert('Terima kasih, ' + name + '\nPesan Anda telah tercatat.\nKontak: ' + email);
+      document.getElementById('name').value='';document.getElementById('email').value='';document.getElementById('message').value='';
+    }
+  </script>
+</body>
+</html>
